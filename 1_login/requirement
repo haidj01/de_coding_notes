@@ -1,0 +1,15 @@
+
+
+같은 날 중복 로그인 가능
+3일 이상 연속으로 로그인한 user_id를 구하세요.
+결과: user_id, streak_start, streak_end, streak_days
+
+예시:
+logins(user_id INT, login_date DATE)
+user_id	login_date
+1	2026-10-01
+1	2026-10-02
+1	2026-10-02
+1	2026-10-03
+2	2026-10-01
+2	2026-10-03
